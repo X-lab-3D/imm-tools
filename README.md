@@ -480,7 +480,7 @@ frequencies in `immtools/models` are derived from data under these licences:
 | data | licence |
 |---|---|
 | IMGT (IMGT/3Dstructure-DB, IMGT/DomainDisplay) | CC BY 4.0 |
-| IPD-IMGT/HLA, IPD-MHC | CC BY-ND |
+| IPD-IMGT/HLA, IPD-MHC | CC BY-ND; MHC reference sequences included with permission from IPD (Dec 2026) |
 | UniProt | CC BY 4.0 |
 | AlphaFold DB | CC BY 4.0 |
 | VDJ.online gene library | no restrictions on use or distribution; cite MiXCR |

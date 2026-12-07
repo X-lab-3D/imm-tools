@@ -9,7 +9,8 @@ Third-party components (see README, "Acknowledgements and third-party components
   https://github.com/X-lab-3D/ANARCI-pyhmmer-fork (a dependency, not redistributed here).
 - The MHC and TCR-constant models and the MHC reference sequences in immtools/models are
   derived from data of IMGT (https://www.imgt.org; CC BY 4.0), IPD-IMGT/HLA and IPD-MHC
-  (https://www.ebi.ac.uk/ipd/; CC BY-ND), UniProt (CC BY 4.0) and AlphaFold DB (CC BY 4.0);
+  (https://www.ebi.ac.uk/ipd/; CC BY-ND; the MHC reference sequences are included with
+  permission from IPD, December 2026), UniProt (CC BY 4.0) and AlphaFold DB (CC BY 4.0);
   their terms apply. IMGT(R) is a registered trademark of CNRS.
 - immtools/models/tcr_alleles/vdjonline.tsv (human TCR allele frequencies) comes from the
   VDJ.online gene library (https://vdj.online/library), MiLaboratories Inc., which places no
