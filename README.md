@@ -12,7 +12,7 @@ Command-line tools in the style of [pdb-tools](https://github.com/haddocking/pdb
 (PDB or mmCIF in, stdout out, chainable with pipes), plus a Python interface.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/X-lab-3D/imm-tools/blob/main/examples/try_imm_tools.ipynb) – try every tool in your browser, nothing to install.
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.ZZZZZZZ.svg)](https://doi.org/10.5281/zenodo.ZZZZZZZ)
+[![DOI](https://zenodo.org/badge/github/1447974860.svg)](https://doi.org/10.5281/zenodo.24942537)
 
 ## What is it for?
 
