@@ -1,0 +1,27 @@
+diff --git a/NOTICE b/NOTICE
+index b1e6a17..c56209e 100644
+--- a/NOTICE
++++ b/NOTICE
+@@ -9,7 +9,8 @@ Third-party components (see README, "Acknowledgements and third-party components
+   https://github.com/X-lab-3D/ANARCI-pyhmmer-fork (a dependency, not redistributed here).
+ - The MHC and TCR-constant models and the MHC reference sequences in immtools/models are
+   derived from data of IMGT (https://www.imgt.org; CC BY 4.0), IPD-IMGT/HLA and IPD-MHC
+-  (https://www.ebi.ac.uk/ipd/; CC BY-ND), UniProt (CC BY 4.0) and AlphaFold DB (CC BY 4.0);
++  (https://www.ebi.ac.uk/ipd/; CC BY-ND; the MHC reference sequences are included with
++  permission from IPD, December 2026), UniProt (CC BY 4.0) and AlphaFold DB (CC BY 4.0);
+   their terms apply. IMGT(R) is a registered trademark of CNRS.
+ - immtools/models/tcr_alleles/vdjonline.tsv (human TCR allele frequencies) comes from the
+   VDJ.online gene library (https://vdj.online/library), MiLaboratories Inc., which places no
+diff --git a/README.md b/README.md
+index a243899..48c76c4 100644
+--- a/README.md
++++ b/README.md
+@@ -480,7 +480,7 @@ frequencies in `immtools/models` are derived from data under these licences:
+ | data | licence |
+ |---|---|
+ | IMGT (IMGT/3Dstructure-DB, IMGT/DomainDisplay) | CC BY 4.0 |
+-| IPD-IMGT/HLA, IPD-MHC | CC BY-ND |
++| IPD-IMGT/HLA, IPD-MHC | CC BY-ND; MHC reference sequences included with permission from IPD (Dec 2026) |
+ | UniProt | CC BY 4.0 |
+ | AlphaFold DB | CC BY 4.0 |
+ | VDJ.online gene library | no restrictions on use or distribution; cite MiXCR |

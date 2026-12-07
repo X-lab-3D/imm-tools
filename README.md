@@ -12,6 +12,7 @@ Command-line tools in the style of [pdb-tools](https://github.com/haddocking/pdb
 (PDB or mmCIF in, stdout out, chainable with pipes), plus a Python interface.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/X-lab-3D/imm-tools/blob/main/examples/try_imm_tools.ipynb) – try every tool in your browser, nothing to install.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.ZZZZZZZ.svg)](https://doi.org/10.5281/zenodo.ZZZZZZZ)
 
 ## What is it for?
 
@@ -468,6 +469,17 @@ Data used to build the models and reference sequences
 IMGT data are used under the Creative Commons Attribution 4.0 (CC BY 4.0) licence. IMGT® is a
 registered trademark of CNRS. imm-tools is not affiliated with or endorsed by IMGT, IPD,
 UniProt or EMBL-EBI.
+
+## Citation
+
+If you use imm-tools in your work, please cite it:
+
+> Xue, L. C. imm-tools: consistent IMGT numbering and chain IDs for TCR–pMHC structures.
+> Zenodo. https://doi.org/10.5281/zenodo.ZZZZZZZ
+
+`CITATION.cff` in this repository holds the same metadata in machine-readable form; GitHub's
+"Cite this repository" button reads it. Please also cite the data resources the models are
+built from (see Acknowledgements).
 
 ## Licence
 

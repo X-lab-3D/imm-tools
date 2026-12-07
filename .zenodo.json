@@ -1,0 +1,35 @@
+{
+  "title": "imm-tools: consistent IMGT numbering and chain IDs for TCR-pMHC structures",
+  "description": "<p><strong>imm-tools</strong> is a pdb-tools-style command-line toolbox and Python library that gives T-cell receptor, MHC and peptide chains in PDB and mmCIF structures consistent IMGT numbering and chain IDs.</p><p>It numbers TCR V and C domains, MHC class I and class II domains of any jawed vertebrate species, beta-2 microglobulin and the peptide; annotates CDRs and V/J germline genes; names the closest MHC allele and the closest common TCR allele; and extracts TCR-pMHC complexes from multi-copy structures. Each tool reads a structure on standard input and writes one on standard output, so the tools can be piped together.</p><p>Source code and documentation: <a href=\"https://github.com/X-lab-3D/imm-tools\">https://github.com/X-lab-3D/imm-tools</a></p>",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Xue, Li C.",
+      "affiliation": "Center for Molecular and Biomolecular Informatics, Radboud University Medical Center, Nijmegen, The Netherlands",
+      "orcid": "0000-0002-2613-538X"
+    }
+  ],
+  "keywords": [
+    "IMGT numbering",
+    "T-cell receptor",
+    "TCR",
+    "MHC",
+    "pMHC",
+    "immunoinformatics",
+    "structural bioinformatics",
+    "PDB",
+    "mmCIF",
+    "antigen receptor",
+    "immunopeptidomics",
+    "bioinformatics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/X-lab-3D/imm-tools",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
