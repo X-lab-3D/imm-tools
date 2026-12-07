@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-Consistent IMGT numbering (V-DOMAIN and MHC G-DOMAIN) and standardized chain IDs across full TCR–pMHC complexes—including TCR, MHC Class I & II of any species, β2m, and peptide—so that the same residue number maps to the exact same structural position in every structure.
+IMGT numbering and standard chain IDs for whole TCR–pMHC complexes. Not just the TCR: the MHC class I and II domains of any species, β2m and the peptide are numbered too, so the same residue number means the same structural position in every structure.
 
 Command-line tools in the style of [pdb-tools](https://github.com/haddocking/pdb-tools)
 (PDB or mmCIF in, stdout out, chainable with pipes), plus a Python interface.
