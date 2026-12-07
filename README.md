@@ -475,7 +475,7 @@ UniProt or EMBL-EBI.
 If you use imm-tools in your work, please cite it:
 
 > Xue, L. C. imm-tools: consistent IMGT numbering and chain IDs for TCR–pMHC structures.
-> Zenodo. https://doi.org/10.5281/zenodo.ZZZZZZZ
+> Zenodo. https://doi.org/10.5281/zenodo.24942537
 
 `CITATION.cff` in this repository holds the same metadata in machine-readable form; GitHub's
 "Cite this repository" button reads it. Please also cite the data resources the models are
