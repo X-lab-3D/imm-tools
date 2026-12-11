@@ -496,6 +496,11 @@ frequencies in `immtools/models` are derived from data under these licences:
 | AlphaFold DB | CC BY 4.0 |
 | VDJ.online gene library | no restrictions on use or distribution; cite MiXCR |
 
+The IPD-derived MHC reference sequences (`immtools/models/mhc_refs.fasta.gz`) are included
+with permission from IPD (December 2026). The Apache-2.0 licence applies to the code, not to
+this file. **A commercial company that uses imm-tools, or includes these data in its own
+applications, needs separate permission from IPD** and should contact IPD directly.
+
 Please cite these resources (see Acknowledgements) and check their terms before
 redistributing the models. The scripts that built the TCR constant-domain models, the MHC
 reference sequences and the TCR allele table are in `dev/`.

@@ -12,6 +12,10 @@ Third-party components (see README, "Acknowledgements and third-party components
   (https://www.ebi.ac.uk/ipd/; CC BY-ND; the MHC reference sequences are included with
   permission from IPD, December 2026), UniProt (CC BY 4.0) and AlphaFold DB (CC BY 4.0);
   their terms apply. IMGT(R) is a registered trademark of CNRS.
+  The Apache-2.0 licence of this software does not extend to the IPD-derived MHC reference
+  sequences in immtools/models/mhc_refs.fasta.gz. A commercial company that uses imm-tools,
+  or includes these data in its own applications, needs separate permission from IPD and
+  should contact IPD (https://www.ebi.ac.uk/ipd/) directly.
 - immtools/models/tcr_alleles/vdjonline.tsv (human TCR allele frequencies) comes from the
   VDJ.online gene library (https://vdj.online/library), MiLaboratories Inc., which places no
   restrictions on the use or distribution of its molecular data. Frequencies: Mikelov et al.,
