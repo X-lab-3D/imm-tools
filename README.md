@@ -17,8 +17,6 @@ Command-line tools in the style of [pdb-tools](https://github.com/haddocking/pdb
 [![DOI](https://zenodo.org/badge/github/1447974860.svg)](https://doi.org/10.5281/zenodo.24942537)
 [![License](https://img.shields.io/pypi/l/imm-pdb-tools.svg)](LICENSE)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/X-lab-3D/imm-tools/blob/main/examples/try_imm_tools.ipynb) – try every tool in your browser, nothing to install.
-
 ## What is it for?
 
 Every PDB entry, and every docking or prediction model, names its chains and numbers its
@@ -48,6 +46,13 @@ That makes everyday tasks one-liners instead of per-structure scripts:
 * **Prepare datasets** (e.g. for machine learning): one complex per file, the same chain
   order and numbering, a table of chain types, genes and alleles
   ([examples/batch.sh](examples/batch.sh)).
+
+### Try it before you install it
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/X-lab-3D/imm-tools/blob/main/examples/try_imm_tools.ipynb)
+
+Every tool, run on a real structure, in your browser. Nothing to install, no account needed
+– the notebook does `pip install` for you and fetches a PDB entry to work on.
 
 ## What it covers
 
@@ -94,6 +99,8 @@ In short: to number receptor sequences (e.g. from repertoire sequencing), use AN
 ANARCII; to make TCR–pMHC structures comparable, use imm-tools.
 
 ## Install
+
+Or don't: [try it in Colab first](https://colab.research.google.com/github/X-lab-3D/imm-tools/blob/main/examples/try_imm_tools.ipynb), nothing to install.
 
 ```bash
 pip install imm-pdb-tools
