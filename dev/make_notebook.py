@@ -24,7 +24,7 @@ imm-tools, type the same commands in a terminal **without the `!`**, e.g.
 
 Documentation: <https://github.com/X-lab-3D/imm-tools>"""),
 md("## 1. Install (about a minute)"),
-code("""!pip install -q git+https://github.com/X-lab-3D/imm-tools.git py3Dmol
+code("""!pip install -q imm-pdb-tools py3Dmol
 !imm_setup"""),
 md("""## 2. Get a structure
 

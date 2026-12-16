@@ -90,8 +90,11 @@ ANARCII; to make TCR–pMHC structures comparable, use imm-tools.
 ## Install
 
 ```bash
-pip install git+https://github.com/X-lab-3D/imm-tools.git
+pip install imm-pdb-tools
 ```
+
+(The package is `imm-pdb-tools` on PyPI because `imm-tools` was too close to an existing
+project name; it installs the `imm_*` commands and the `immtools` Python package.)
 
 or from a clone:
 
