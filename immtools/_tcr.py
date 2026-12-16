@@ -19,7 +19,7 @@ CHAIN_TYPE_LABELS = {
 
 def available():
     try:
-        from anarci import anarci  # noqa: F401
+        from anarci_pyhmmer import anarci  # noqa: F401
         return True
     except ImportError:
         return False
@@ -29,14 +29,14 @@ def status():
     """(ok, message) about the ANARCI installation."""
     import os
     try:
-        import anarci as pkg
-        from anarci import anarci  # noqa: F401
+        import anarci_pyhmmer as pkg
+        from anarci_pyhmmer import anarci  # noqa: F401
     except ImportError as e:
         return False, f"ANARCI not importable ({e}); install it with: pip install anarci-pyhmmer"
     hmm = os.path.join(os.path.dirname(pkg.__file__), "dat", "HMMs", "ALL.hmm")
     if not os.path.exists(hmm):
-        return False, (f"ANARCI found at {os.path.dirname(pkg.__file__)} but without its HMMs "
-                       "(another anarci package?); reinstall with: pip install --force-reinstall anarci-pyhmmer")
+        return False, (f"ANARCI found at {os.path.dirname(pkg.__file__)} but without its HMMs; "
+                       "reinstall with: pip install --force-reinstall anarci-pyhmmer")
     r = number_chain("DAGVIQSPRHEVTEMGQEVTLRCKPISGHNSLFWYRQTMMRGLELLIYFNNNVPIDDSGMPEDRFSAKMPNASFSTLKIQPSEPRDSAVYFCASSYVGNTGELFFGEGSRLTVL")
     if not r or r[1][0]["chain_type"] != "B":
         return False, "ANARCI is installed but did not number a test TCR beta chain"
@@ -56,7 +56,7 @@ def number_chain(seq, scheme="imgt", bit_score_threshold=80):
     per residue of `seq` (None = outside the variable domain); domains = [dict(chain_type,
     label, species, v_gene, v_species, v_identity, j_gene, j_species, j_identity, start, end,
     bitscore)]."""
-    from anarci import anarci
+    from anarci_pyhmmer import anarci
     numbering, details, _ = anarci([("q", seq)], scheme=scheme, output=False,
                                    bit_score_threshold=bit_score_threshold,
                                    assign_germline=True)

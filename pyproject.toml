@@ -21,8 +21,8 @@ dependencies = [
     "pdb-tools>=2.5",
     "gemmi>=0.6",
     # ANARCI on pyhmmer with the IMGT HMMs included (X-lab-3D fork of David Prihoda's port).
-    # Not on PyPI: installed from the fork, pinned to a commit.
-    "anarci-pyhmmer @ git+https://github.com/X-lab-3D/ANARCI-pyhmmer-fork.git@20fa3e4baadafb61ed5c1a87720e19dd03bb4a04",
+    # Imports as anarci_pyhmmer, so it coexists with the official anarci package.
+    "anarci-pyhmmer>=1.4.0",
 ]
 
 [project.scripts]

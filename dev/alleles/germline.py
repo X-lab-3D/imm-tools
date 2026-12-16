@@ -20,7 +20,7 @@ _TEMPLATES = {}
 def templates(species="human"):
     """segment -> gene -> ANARCI's IMGT-gapped germline (first allele of the gene)."""
     if species not in _TEMPLATES:
-        from anarci.germlines import all_germlines
+        from anarci_pyhmmer.germlines import all_germlines
         t = {"V": {}, "J": {}}
         for seg in "VJ":
             for chain in "ABGD":
