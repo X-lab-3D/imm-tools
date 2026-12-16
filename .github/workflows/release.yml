@@ -1,0 +1,84 @@
+name: release
+
+# Tag a commit and push the tag, and this builds the package, publishes it to
+# PyPI and creates the GitHub release (which is what makes Zenodo archive it):
+#
+#     git tag v0.6.0 && git push --tags
+#
+# Publishing uses PyPI trusted publishing, so no API token is stored here.
+# Set it up once at https://pypi.org/manage/project/imm-pdb-tools/settings/publishing/
+# with owner "X-lab-3D", repository "imm-tools", workflow "release.yml".
+
+on:
+  push:
+    tags: ["v*"]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check the tag matches the version in the code
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          pyproject=$(grep -m1 '^version = ' pyproject.toml | cut -d'"' -f2)
+          init=$(grep -m1 '^__version__ = ' immtools/__init__.py | cut -d'"' -f2)
+          echo "tag=$tag pyproject=$pyproject __init__=$init"
+          if [ "$tag" != "$pyproject" ] || [ "$tag" != "$init" ]; then
+            echo "::error::Tag $tag does not match pyproject.toml ($pyproject) and immtools/__init__.py ($init)"
+            exit 1
+          fi
+
+      - name: Build
+        run: |
+          python -m pip install --upgrade build twine
+          python -m build
+          twine check dist/*
+
+      - name: Install the built wheel and run the tests against it
+        run: |
+          python -m venv /tmp/v
+          /tmp/v/bin/pip install dist/*.whl pytest
+          /tmp/v/bin/imm_setup
+          PATH="/tmp/v/bin:$PATH" /tmp/v/bin/python -m pytest -q tests
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+
+  pypi:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write          # trusted publishing; no token needed
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
+
+  github-release:
+    needs: pypi
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write          # create the release; this is what triggers Zenodo
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/* \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "imm-tools $GITHUB_REF_NAME" \
+            --generate-notes
