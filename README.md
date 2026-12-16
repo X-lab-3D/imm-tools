@@ -10,8 +10,14 @@ IMGT numbering and standard chain IDs for whole TCR–pMHC complexes. Not just t
 Command-line tools in the style of [pdb-tools](https://github.com/haddocking/pdb-tools)
 (PDB or mmCIF in, stdout out, chainable with pipes), plus a Python interface.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/X-lab-3D/imm-tools/blob/main/examples/try_imm_tools.ipynb) – try every tool in your browser, nothing to install.
+[![PyPI version](https://img.shields.io/pypi/v/imm-pdb-tools.svg)](https://pypi.org/project/imm-pdb-tools/)
+[![PyPI downloads](https://img.shields.io/pypi/dm/imm-pdb-tools.svg)](https://pypi.org/project/imm-pdb-tools/)
+[![Python versions](https://img.shields.io/pypi/pyversions/imm-pdb-tools.svg)](https://pypi.org/project/imm-pdb-tools/)
+[![tests](https://github.com/X-lab-3D/imm-tools/actions/workflows/tests.yml/badge.svg)](https://github.com/X-lab-3D/imm-tools/actions/workflows/tests.yml)
 [![DOI](https://zenodo.org/badge/github/1447974860.svg)](https://doi.org/10.5281/zenodo.24942537)
+[![License](https://img.shields.io/pypi/l/imm-pdb-tools.svg)](LICENSE)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/X-lab-3D/imm-tools/blob/main/examples/try_imm_tools.ipynb) – try every tool in your browser, nothing to install.
 
 ## What is it for?
 
