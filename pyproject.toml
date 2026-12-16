@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "imm-tools"
-version = "0.4.0"
+version = "0.5.0"
 description = "Consistent IMGT numbering and chain IDs for TCR-pMHC structures (TCR, MHC of any species, beta2m, peptide); pdb-tools-style command-line tools and a Python interface."
 readme = "README.md"
 requires-python = ">=3.9"
