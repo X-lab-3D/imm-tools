@@ -124,13 +124,18 @@ def complexes(structure):
     return _complex.find(doc.model())
 
 
-def cdrs(structure):
-    """CDRs of the TCR chains: list of dicts (chain, type, cdr, residues, length, sequence)."""
+def cdrs(structure, *, definition="imgt", ranges=None):
+    """Return TCR CDRs as dicts (chain, type, cdr, residues, length, sequence).
+
+    Use "imgt_junction" to include positions 104 and 118 in CDR3.
+    Override individual inclusive IMGT intervals with ranges={3: (105, 118)}.
+    Overrides apply to all TCR chains and take precedence over the preset.
+    """
     from . import imm_cdr
     _require_anarci()
     doc, _ = _read(structure)
     out = []
-    for cid, kind, k, rs in imm_cdr.cdrs(doc.model()):
+    for cid, kind, k, rs in imm_cdr.cdrs(doc.model(), definition=definition, ranges=ranges):
         out.append(dict(chain=cid, type=kind, cdr=f"CDR{k}",
                         residues=[_io.resid(r) for r in rs], length=len(rs),
                         sequence=_chains.sequence(rs)))

@@ -262,6 +262,8 @@ immtools.number_tcr(seq, constant=True)   # .genes: species, V / J genes
 immtools.annotate("3qdg.pdb")              # list of dicts, as imm_annotate
 immtools.complexes("1d9k.pdb")             # [{'mhc': 'C', 'mhcb': 'D', 'pep': 'P', ...}, ...]
 immtools.cdrs("3qdg.pdb")                  # chain, cdr, residues, sequence
+immtools.cdrs("3qdg.pdb", definition="imgt_junction")  # CDR3 includes 104 and 118
+immtools.cdrs("3qdg.pdb", ranges={3: (105, 118)})      # override only CDR3
 immtools.check("3qdg_imgt.pdb")            # list of dicts, as imm_check
 
 text = immtools.renumber("3qdg.cif", out="3qdg_imgt.cif", constant=True)
@@ -270,6 +272,12 @@ text = immtools.rechain(immtools.select_complex("1d9k.pdb", 2), out="1d9k_2.pdb"
 model = immtools.structure(text)           # Biopython model, for your own analyses
 model["D"][104].get_resname()              # 'CYS': the conserved Cys at IMGT 104
 ```
+
+In Python, `cdrs` defaults to `definition="imgt"` (27–38, 56–65, 105–117).
+The `imgt_junction` preset expands only CDR3 to 104–118. Use `ranges` to
+override any subset of CDRs (keys 1, 2, 3) for all TCR chains in that call.
+Intervals use inclusive IMGT positions from 1 to 128. Overrides take priority
+over the preset. The output keeps the same CDR labels and input residue IDs.
 
 Structures can be a file path (PDB or mmCIF), an open file or the file content as a
 string; functions that change a structure return the new content and write it to `out` if

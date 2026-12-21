@@ -49,6 +49,7 @@ PARTS = {"tcr": ("TCR", ("tcra", "tcrb")),
 # --------------------------------------------------------------------------- CDRs
 # IMGT CDR ranges of V domains (IMGT positions, any receptor)
 CDR = {1: (27, 38), 2: (56, 65), 3: (105, 117)}
+CDR_DEFINITIONS = {"imgt": CDR, "imgt_junction": {**CDR, 3: (104, 118)}}
 # kind -> prefix used in imm_cdr options (a1, b3, ...)
 CDR_SIDE = {"TCR_alpha": "a", "TCR_gamma": "a", "TCR_beta": "b", "TCR_delta": "b"}
 

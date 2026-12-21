@@ -102,3 +102,31 @@ def test_annotate_allele_sources():
     assert default[0]["closest_common_allele"].startswith("TRAV26-2")
     with pytest.raises(ValueError):
         immtools.annotate(pdb, freq="vdjonline/XYZ")
+
+
+def test_cdr_definitions():
+    pdb = DATA / "3qdg_rcsb.pdb"
+    standard = immtools.cdrs(pdb)
+    junction = immtools.cdrs(DATA / "3qdg_rcsb.cif", definition="imgt_junction")
+    custom = immtools.cdrs(pdb, ranges={3: (105, 118)})
+    assert len(standard) == len(junction) == len(custom) == 6
+    for original, full, partial in zip(standard, junction, custom):
+        if original["cdr"] == "CDR3":
+            assert full["sequence"] == "C" + original["sequence"] + "F"
+            assert partial["sequence"] == original["sequence"] + "F"
+            assert full["residues"][1:-1] == original["residues"]
+        else:
+            assert original == full == partial
+    assert immtools.cdrs(pdb) == standard
+
+
+def test_cdr_overrides():
+    pdb = DATA / "3qdg_rcsb.pdb"
+    rows = immtools.cdrs(pdb, definition="imgt_junction", ranges={1: (27, 27), 3: (105, 117)})
+    assert [r["length"] for r in rows if r["cdr"] == "CDR1"] == [1, 1]
+    assert [r["sequence"] for r in rows if r["cdr"] == "CDR3"] == ["AVNFGGGKLI", "ASSLSFGTEAF"]
+    with pytest.raises(ValueError):
+        immtools.cdrs(pdb, definition="unknown")
+    for ranges in ({4: (1, 2)}, {3: (118, 105)}, {1: (0, 27)}, {2: (56, 129)}, {3: (105,)}):
+        with pytest.raises(ValueError):
+            immtools.cdrs(pdb, ranges=ranges)

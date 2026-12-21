@@ -24,7 +24,7 @@ This program is part of imm-tools, made in the style of pdb-tools.
 import sys
 
 from immtools import _io, _doc, _chains, _tcr
-from immtools._registry import CDR, CDR_SIDE as SIDE
+from immtools._registry import CDR_DEFINITIONS, CDR_SIDE as SIDE
 
 
 def selection(option):
@@ -41,15 +41,36 @@ def selection(option):
     return sel
 
 
-def cdrs(model):
+def _cdr_ranges(definition, ranges):
+    from collections.abc import Mapping
+
+    if definition not in CDR_DEFINITIONS:
+        raise ValueError("Unknown CDR definition. Choose imgt or imgt_junction.")
+    bounds = CDR_DEFINITIONS[definition].copy()
+    if ranges is None:
+        return bounds
+    if not isinstance(ranges, Mapping):
+        raise ValueError("Expected a mapping of CDR numbers to (start, end) pairs")
+    for k, pair in ranges.items():
+        if type(k) is not int or k not in bounds:
+            raise ValueError("CDR number must be 1, 2 or 3")
+        if (not isinstance(pair, (tuple, list)) or len(pair) != 2
+                or any(type(n) is not int for n in pair) or not 1 <= pair[0] <= pair[1] <= 128):
+            raise ValueError(f"CDR{k} requires integer IMGT bounds 1 <= start <= end <= 128")
+        bounds[k] = pair
+    return bounds
+
+
+def cdrs(model, *, definition="imgt", ranges=None):
     """[(chain, kind, cdr number, [residues])]"""
+    bounds = _cdr_ranges(definition, ranges)
     out = []
     for ch in model:
         c = _chains.identify(ch)
         if c["kind"] not in SIDE:
             continue
         labels = c["tcr"][0]
-        for k, (lo, hi) in CDR.items():
+        for k, (lo, hi) in bounds.items():
             rs = [r for r, l in zip(c["residues"], labels) if l and l[0] < 1000 and lo <= l[0] <= hi]
             out.append((ch.id, c["kind"], k, rs))
     return out
