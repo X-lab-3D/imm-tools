@@ -14,7 +14,7 @@ Command-line tools in the style of [pdb-tools](https://github.com/haddocking/pdb
 [![PyPI downloads](https://img.shields.io/pypi/dm/imm-pdb-tools.svg)](https://pypi.org/project/imm-pdb-tools/)
 [![Python versions](https://img.shields.io/pypi/pyversions/imm-pdb-tools.svg)](https://pypi.org/project/imm-pdb-tools/)
 [![tests](https://github.com/X-lab-3D/imm-tools/actions/workflows/tests.yml/badge.svg)](https://github.com/X-lab-3D/imm-tools/actions/workflows/tests.yml)
-[![DOI](https://zenodo.org/badge/github/1447974860.svg)](https://doi.org/10.5281/zenodo.24942537)
+[![DOI](https://zenodo.org/badge/github/1447974860.svg)](https://doi.org/10.5281/zenodo.25567674)
 [![License](https://img.shields.io/pypi/l/imm-pdb-tools.svg)](LICENSE)
 
 ## What is it for?
@@ -513,7 +513,7 @@ UniProt or EMBL-EBI.
 If you use imm-tools in your work, please cite it:
 
 > Xue, L. C. imm-tools: consistent IMGT numbering and chain IDs for TCR–pMHC structures.
-> Zenodo. https://doi.org/10.5281/zenodo.24942537
+> Zenodo. https://doi.org/10.5281/zenodo.25567674
 
 `CITATION.cff` in this repository holds the same metadata in machine-readable form; GitHub's
 "Cite this repository" button reads it. Please also cite the data resources the models are
