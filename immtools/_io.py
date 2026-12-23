@@ -252,6 +252,25 @@ def _ss_record(line, by_res, order):
     return out
 
 
+def stamp(text, note, fmt):
+    """Record `note` in the output: a REMARK line (PDB) or a comment (mmCIF).
+
+    Added once: a note already there (the file was numbered before, or piped through two
+    commands) is left alone.  The line sits before the coordinates, where every parser
+    skips it."""
+    if note in text:
+        return text
+    lines = text.splitlines(keepends=True)
+    if fmt == "cif":
+        at = next((i for i, l in enumerate(lines) if l.startswith("data_")), -1) + 1
+        lines.insert(at, f"# {note}\n")
+        return "".join(lines)
+    at = next((i for i, l in enumerate(lines)
+               if l.startswith(COORD) or l.startswith(("MODEL ", "TER", "ANISOU"))), len(lines))
+    lines.insert(at, f"REMARK 999 {note}"[:80].ljust(80).rstrip() + "\n")
+    return "".join(lines)
+
+
 def write(lines):
     """Write a string or a list of lines to stdout."""
     try:

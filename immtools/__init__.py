@@ -16,4 +16,5 @@
 __version__ = "0.5.0"
 
 from .api import (Numbering, number_mhc, number_tcr, annotate, allele_sources,  # noqa
-                  complexes, cdrs, check, renumber, rechain, select_complex, structure)
+                  complexes, cdrs, check, renumber, rechain, select_complex, structure,
+                  models_version)

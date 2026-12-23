@@ -15,7 +15,7 @@ Example:
 
 Columns:
     file chain type complex length species gene_allele identity closest_common_allele
-    common_identity common_differences common_source domains
+    common_identity common_differences common_source domains mhc_models
     type      TCR_alpha/beta/gamma/delta, MHC_I, MHC_II_alpha, MHC_II_beta, B2M, peptide,
               antibody_heavy/kappa/lambda, other
     complex   TCR-pMHC complex the chain belongs to (1, 2, ... ; see imm_complex)
@@ -28,6 +28,9 @@ Columns:
               Sources and populations: README, "Annotation". Default: vdjonline (human; TCR
               repertoires of 134 donors, predominantly of European descent)
     domains   name:first-last residue (numbers as in the input file)
+    mhc_models
+              version of the MHC model set that numbered this chain (empty for chains the
+              MHC models did not number); the numbering is tied to that version
 
 This program is part of imm-tools, made in the style of pdb-tools.
 """
@@ -41,7 +44,7 @@ SPECIES = {"human": "Homo sapiens", "mouse": "Mus musculus", "rat": "Rattus norv
 
 COLS = ("file", "chain", "type", "complex", "length", "species", "gene_allele",
         "identity", "closest_common_allele", "common_identity", "common_differences",
-        "common_source", "domains")
+        "common_source", "domains", "mhc_models")
 
 
 def _range(rs, idx):
@@ -65,8 +68,10 @@ def options(option):
 
 def annotate(c, freq=""):
     rs = c["residues"]
-    row = dict(species="", gene_allele="", identity="", domains="", **_alleles.EMPTY)
+    row = dict(species="", gene_allele="", identity="", domains="", mhc_models="",
+               **_alleles.EMPTY)
     if c["mhc"]:
+        row["mhc_models"] = _mhc.models_version()
         labels, info = c["mhc"]
         best = _annot.closest(c["seq"], labels, info["chain_type"])
         if best:

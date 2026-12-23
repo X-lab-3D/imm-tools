@@ -50,6 +50,22 @@ DEFAULT_DIRS = [HERE / "models" / "mhc_broad", HERE / "models" / "mhc_mammal"]
 _cache = {}
 
 
+def models_version():
+    """Version of the MHC model set shipped with this package ("unknown" if not recorded).
+
+    The numbering a model set produces is tied to that set: a later set, built from more
+    sequences, can move a column across the match-state threshold and shift the positions
+    after it.  Results worth comparing should name this version.
+    """
+    if "version" not in _cache:
+        try:
+            _cache["version"] = json.loads(
+                (HERE / "models" / "MODELS_VERSION.json").read_text())["version"]
+        except (OSError, ValueError, KeyError):
+            _cache["version"] = "unknown"
+    return _cache["version"]
+
+
 def _sets():
     """[(hmms, meta)] for every model set in use."""
     if "sets" not in _cache:
