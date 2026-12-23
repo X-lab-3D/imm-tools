@@ -25,11 +25,11 @@ jobs:
       - name: Check the tag matches the version in the code
         run: |
           tag="${GITHUB_REF_NAME#v}"
-          pyproject=$(grep -m1 '^version = ' pyproject.toml | cut -d'"' -f2)
           init=$(grep -m1 '^__version__ = ' immtools/__init__.py | cut -d'"' -f2)
-          echo "tag=$tag pyproject=$pyproject __init__=$init"
-          if [ "$tag" != "$pyproject" ] || [ "$tag" != "$init" ]; then
-            echo "::error::Tag $tag does not match pyproject.toml ($pyproject) and immtools/__init__.py ($init)"
+          cff=$(grep -m1 '^version: ' CITATION.cff | awk '{print $2}')
+          echo "tag=$tag __init__=$init CITATION.cff=$cff"
+          if [ "$tag" != "$init" ] || [ "$tag" != "$cff" ]; then
+            echo "::error::Tag $tag does not match immtools/__init__.py ($init) or CITATION.cff ($cff)"
             exit 1
           fi
 
