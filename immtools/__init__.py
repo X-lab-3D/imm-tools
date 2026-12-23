@@ -13,7 +13,8 @@
     imm_check     sanity-check the numbering
     imm_setup     check the ANARCI backend (anarci-pyhmmer)
 """
-__version__ = "0.5.0"
+__version__ = "0.6.0"
 
 from .api import (Numbering, number_mhc, number_tcr, annotate, allele_sources,  # noqa
-                  complexes, cdrs, check, renumber, rechain, select_complex, structure)
+                  complexes, cdrs, check, renumber, rechain, select_complex, structure,
+                  models_version)

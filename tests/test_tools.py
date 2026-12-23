@@ -81,7 +81,9 @@ def test_only_number_columns_change():
     out, _ = run("imm_mhcnum", PDB1)
     out, _ = run("imm_tcrnum", "-const", inp=out)
     out, _ = run("imm_pepnum", inp=out)
-    a, b = src.splitlines(), out.splitlines()
+    a = src.splitlines()
+    # imm_mhcnum records the model set in a REMARK; every other line is untouched
+    b = [l for l in out.splitlines() if not l.startswith("REMARK 999 imm-tools")]
     assert len(a) == len(b)
     for x, y in zip(a, b):
         if x.startswith(("ATOM", "HETATM")):
@@ -245,3 +247,25 @@ def test_mmcif_long_chain_ids(tmp_path):
     st = gemmi.read_structure(str(tmp_path / "n.cif"))
     nums = [str(r.seqid) for r in st[0]["Ax"] if r.het_flag == "A"]
     assert "1092" in nums and "2001A" in nums
+
+
+def test_mhcnum_records_the_model_version():
+    import immtools
+    out, _ = run("imm_mhcnum", PDB1)
+    stamp = [l for l in out.splitlines() if l.startswith("REMARK 999")]
+    assert len(stamp) == 1 and immtools.models_version() in stamp[0]
+    assert "imm_mhcnum" in stamp[0] and immtools.__version__ in stamp[0]
+    # the note sits before the coordinates, and numbering a numbered file does not repeat it
+    first_atom = next(i for i, l in enumerate(out.splitlines()) if l.startswith(("ATOM", "HETATM")))
+    assert out.splitlines().index(stamp[0]) < first_atom
+    again, _ = run("imm_mhcnum", "-", inp=out)
+    assert len([l for l in again.splitlines() if l.startswith("REMARK 999")]) == 1
+
+
+def test_annotate_reports_the_model_version():
+    import immtools
+    out, _ = run("imm_annotate", PDB1)
+    rows = {r["chain"]: r for r in tsv(out)}
+    assert rows["A"]["mhc_models"] == immtools.models_version()     # MHC class I heavy chain
+    assert rows["B"]["mhc_models"] == immtools.models_version()     # beta2m
+    assert rows["D"]["mhc_models"] == ""                            # TCR: numbered by ANARCI

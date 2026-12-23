@@ -4,7 +4,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "imm-pdb-tools"
-version = "0.5.0"
+# single source of the version: immtools/__init__.py (tests/test_units.py keeps CITATION.cff
+# in step, so a release bumps one line)
+dynamic = ["version"]
 description = "Consistent IMGT numbering and chain IDs for TCR-pMHC structures (TCR, MHC of any species, beta2m, peptide); pdb-tools-style command-line tools and a Python interface."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -40,6 +42,9 @@ imm_tcrnum = "immtools.imm_tcrnum:main"
 
 [tool.setuptools]
 packages = ["immtools"]
+
+[tool.setuptools.dynamic]
+version = {attr = "immtools.__version__"}
 
 [tool.setuptools.package-data]
 immtools = ["models/*/*", "models/*.gz", "models/*.json"]

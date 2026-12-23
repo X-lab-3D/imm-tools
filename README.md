@@ -338,10 +338,33 @@ TCR contacts. Made with [docs/make_figures.py](docs/make_figures.py).*
 
 **Peptide** (`imm_pepnum`): 1…n.
 
+### Which models numbered it
+
+The numbering an MHC chain gets is tied to the model set that produced it, not only to the
+version of the code: a later set, built from more sequences, can move a column across the
+match-state threshold and shift every position after it in that domain. So the version
+travels with the result. `imm_mhcnum` writes it into the file it produces —
+
+```
+REMARK 999 imm-tools 0.5.0 imm_mhcnum: IMGT numbering, MHC model set 2026.11
+```
+
+— as a comment line after `data_` in mmCIF, and `imm_annotate` reports it in the
+`mhc_models` column for every chain the MHC models numbered. In Python:
+
+```python
+import immtools
+immtools.models_version()      # '2026.11'
+immtools.__version__           # '0.5.0'
+```
+
+Quote both when you publish numbered coordinates or compare results between studies.
+
 ### Annotation
 
 `imm_annotate` columns: file, chain, type, complex, length, species, gene_allele,
-identity, closest_common_allele, common_identity, common_differences, common_source, domains.
+identity, closest_common_allele, common_identity, common_differences, common_source, domains,
+mhc_models.
 
 * TCR: species and V / J germline genes from ANARCI, with the V and J identity.
 * TCR, closest **common** allele: among the alleles of the V and J gene with a population

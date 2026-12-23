@@ -364,3 +364,15 @@ def test_allele_builder_helpers():
     protein = a.imgt.replace("-", "")
     assert germline.number(protein, "TRBV7-8", "V") == a.imgt
     assert germline.number(protein, "TRBV-unknown", "V") is None
+
+
+def test_version_is_stated_once():
+    """pyproject reads the version from the package; CITATION.cff must agree with it."""
+    import immtools
+    root = Path(__file__).resolve().parents[1]
+    pyproject = (root / "pyproject.toml").read_text()
+    assert 'dynamic = ["version"]' in pyproject, "pyproject should not carry its own version"
+    cff = [l for l in (root / "CITATION.cff").read_text().splitlines()
+           if l.startswith("version:")]
+    assert cff == [f"version: {immtools.__version__}"], \
+        f"CITATION.cff says {cff}, the package says {immtools.__version__}"

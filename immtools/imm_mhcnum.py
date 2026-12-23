@@ -21,6 +21,9 @@ Residues before the first domain: 0, -1, ...; after the last domain: the next th
 Any species: two sets of profile HMMs (all jawed-vertebrate lineages, and mammal-focused);
 each domain is numbered by the set that matches it best. Chain breaks are detected from the coordinates.
 
+The output records which models numbered it, as a REMARK line (PDB) or a comment (mmCIF):
+the numbering a model set produces is tied to that set, so the version belongs with the result.
+
 Waters and ligands keep their numbers unless they collide with a new residue number; then
 they move after the chain's last residue. Residue references in HELIX, SHEET, SSBOND, LINK
 and CISPEP records are renumbered too, so viewers show the right secondary structure. A per-chain summary is printed to stderr.
@@ -29,14 +32,18 @@ This program is part of imm-tools, made in the style of pdb-tools.
 """
 import sys
 
-from immtools import _io, _doc, _number
+from immtools import _io, _doc, _number, _mhc
+from immtools import __version__
 
 
 def run(fhandle, option):
     doc = _doc.read(fhandle)
     model = doc.model()
     new = _number.mhc_ids(model, _io.chain_list(option))
-    return doc.renumbered(new).text()
+    out = doc.renumbered(new)
+    note = (f"imm-tools {__version__} imm_mhcnum: IMGT numbering, "
+            f"MHC model set {_mhc.models_version()}")
+    return _io.stamp(out.text(), note, out.fmt)
 
 
 def main():

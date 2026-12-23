@@ -111,6 +111,15 @@ def annotate(structure, chains=None, freq=""):
     return list(imm_annotate.rows(doc.model(), _chainset(chains), name, freq))
 
 
+def models_version():
+    """Version of the MHC model set in use, e.g. "2026.11".
+
+    A numbering result is tied to the model set that produced it; record this version
+    alongside results that will be compared or reused.
+    """
+    return _mhc.models_version()
+
+
 def allele_sources():
     """Installed allele-frequency sources: {name: metadata dict (title, species, populations,
     citation, url, licence, built)}."""
