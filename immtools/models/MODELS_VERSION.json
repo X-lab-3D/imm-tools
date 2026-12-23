@@ -1,6 +1,6 @@
 {
  "version": "2026.11",
- "date": "2026-11-05",
+ "date": "2026-12-23",
  "sequences_per_model": {
   "mhc_broad": {
    "C_ALPHA3": 10352,
