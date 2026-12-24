@@ -56,8 +56,8 @@ the reference itself.
 For each lineage, all of its sequences and structures were removed from training, and
 AlphaFold DB models of that lineage that pass quality filters (domain pTM ≥ 0.75, mean
 pLDDT ≥ 80; residues with pLDDT ≥ 70) were numbered. Reference: the IMGT position each
-residue occupies structurally. This reference is derived from structure in a similar way to
-the broad set's training data, which favours the broad set somewhat.
+residue occupies structurally. This reference is not independent of how the models were
+built, which favours the broad set somewhat.
 
 | lineage left out | chain | residues | mammal | broad | combined |
 |---|---|---|---|---|---|

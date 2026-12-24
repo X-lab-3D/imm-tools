@@ -1,45 +1,45 @@
 reason	type	pdb	chain	species	allele	index	residue	imgt	this_numbering	d_imgt_A	d_structure_A
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	150	D	1061B	1062	8.76	0.29
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	151	V	1062	1063	3.66	0.34
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	152	A	1063	1064	3.47	0.39
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	153	E	1064	1065	3.7	0.47
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	154	S	1065	1066	4.12	0.33
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	155	M	1066	1067	3.75	0.4
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	156	R	1067	1068	3.39	0.41
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	157	A	1068	1069	3.79	0.26
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	158	Y	1069	1070	3.87	0.1
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	159	L	1070	1071	3.73	0.11
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	160	E	1071	1072	3.83	0.35
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	161	G	1072	1072A	4.01	0.49
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	162	Q	1072A	1073	4.07	0.29
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	163	C	1073	1074	3.9	0.26
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	164	V	1074	1075	4.05	0.61
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	165	E	1075	1076	3.72	0.45
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	166	W	1076	1077	3.35	0.52
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	167	L	1077	1078	4.01	0.23
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	168	P	1078	1079	3.9	0.7
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	169	R	1079	1080	4.06	0.51
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	170	Y	1080	1081	4.1	0.32
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	171	L	1081	1082	3.84	0.36
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	172	E	1082	1083	3.78	0.29
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	173	K	1083	1084	4.01	0.52
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	174	G	1084	1085	4.05	0.34
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	175	K	1085	1086	3.85	0.56
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	176	E	1086	1087	4.12	0.48
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	177	T	1087	1088	3.49	0.83
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	178	L	1088	1089	3.87	0.16
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	179	Q	1089	1094	3.92	0.09
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	180	R	1090	2001C	3.31	0.52
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	181	T	1091	2001B	3.86	0.3
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	267	K	2113	2115	5.64	0.47
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	268	P	2114	2116	6.71	0.63
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	269	H	2115	2117	6.61	0.71
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	270	T	2116	2118	6.65	0.32
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	271	L	2117	2119	6.71	0.4
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	272	K	2118	2120	7.17	0.34
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	273	W	2119	2121	7.13	0.37
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	274	E	2120	2122	6.66	1.49
-structure	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	275	P	2121	-	6.85	None
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	150	D	1061B	1062	8.76	0.29
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	151	V	1062	1063	3.66	0.34
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	152	A	1063	1064	3.47	0.39
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	153	E	1064	1065	3.7	0.47
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	154	S	1065	1066	4.12	0.33
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	155	M	1066	1067	3.75	0.4
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	156	R	1067	1068	3.39	0.41
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	157	A	1068	1069	3.79	0.26
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	158	Y	1069	1070	3.87	0.1
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	159	L	1070	1071	3.73	0.11
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	160	E	1071	1072	3.83	0.35
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	161	G	1072	1072A	4.01	0.49
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	162	Q	1072A	1073	4.07	0.29
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	163	C	1073	1074	3.9	0.26
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	164	V	1074	1075	4.05	0.61
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	165	E	1075	1076	3.72	0.45
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	166	W	1076	1077	3.35	0.52
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	167	L	1077	1078	4.01	0.23
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	168	P	1078	1079	3.9	0.7
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	169	R	1079	1080	4.06	0.51
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	170	Y	1080	1081	4.1	0.32
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	171	L	1081	1082	3.84	0.36
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	172	E	1082	1083	3.78	0.29
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	173	K	1083	1084	4.01	0.52
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	174	G	1084	1085	4.05	0.34
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	175	K	1085	1086	3.85	0.56
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	176	E	1086	1087	4.12	0.48
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	177	T	1087	1088	3.49	0.83
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	178	L	1088	1089	3.87	0.16
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	179	Q	1089	1094	3.92	0.09
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	180	R	1090	2001C	3.31	0.52
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	181	T	1091	2001B	3.86	0.3
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	267	K	2113	2115	5.64	0.47
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	268	P	2114	2116	6.71	0.63
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	269	H	2115	2117	6.61	0.71
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	270	T	2116	2118	6.65	0.32
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	271	L	2117	2119	6.71	0.4
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	272	K	2118	2120	7.17	0.34
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	273	W	2119	2121	7.13	0.37
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	274	E	2120	2122	6.66	1.49
+structure	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	275	P	2121	-	6.85	None
 structure	MHC_I_ALPHA	1zvs	D	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	150	D	1061B	1062	8.55	0.4
 structure	MHC_I_ALPHA	1zvs	D	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	151	V	1062	1063	3.52	0.46
 structure	MHC_I_ALPHA	1zvs	D	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	152	A	1063	1064	3.49	0.35
@@ -408,9 +408,9 @@ structure	MHC_I_ALPHA	3qq4	A	Sus scrofa (pig)	Sus scrofa MH1*0401	174	G	1089	108
 structure	MHC_I_ALPHA	3qq4	A	Sus scrofa (pig)	Sus scrofa MH1*0401	175	K	1090	1086	5.26	0.28
 structure	MHC_I_ALPHA	3qq4	A	Sus scrofa (pig)	Sus scrofa MH1*0401	176	D	1091	1087	6.22	0.22
 structure	MHC_I_ALPHA	3qq4	A	Sus scrofa (pig)	Sus scrofa MH1*0401	177	T	1092	1088	8.15	0.48
-structure	MHC_I_ALPHA	3tid	A	Homo sapiens (human)	Mus musculus MH1-K1b	222	E	2045B	-	3.11	None
-structure	MHC_I_ALPHA	3tid	A	Homo sapiens (human)	Mus musculus MH1-K1b	223	L	2045C	2045B	3.37	0.71
-structure	MHC_I_ALPHA	3tid	A	Homo sapiens (human)	Mus musculus MH1-K1b	224	I	2045D	2045C	3.37	0.34
+structure	MHC_I_ALPHA	3tid	A	Mus musculus (Mouse)	Mus musculus MH1-K1b	222	E	2045B	-	3.11	None
+structure	MHC_I_ALPHA	3tid	A	Mus musculus (Mouse)	Mus musculus MH1-K1b	223	L	2045C	2045B	3.37	0.71
+structure	MHC_I_ALPHA	3tid	A	Mus musculus (Mouse)	Mus musculus MH1-K1b	224	I	2045D	2045C	3.37	0.34
 structure	MHC_I_ALPHA	3vj6	A	Mus musculus (house mouse)	Mus musculus H2-T23*02	222	E	2045B	-	3.41	None
 structure	MHC_I_ALPHA	3vj6	A	Mus musculus (house mouse)	Mus musculus H2-T23*02	223	L	2045C	2045B	3.71	0.52
 structure	MHC_I_ALPHA	3vj6	A	Mus musculus (house mouse)	Mus musculus H2-T23*02	224	T	2045D	2045C	3.21	0.47
@@ -1903,98 +1903,98 @@ structure	MHC_I_ALPHA	6iwh	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A
 structure	MHC_I_ALPHA	6iwh	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*02	273	W	2119	2121	6.72	0.71
 structure	MHC_I_ALPHA	6iwh	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*02	274	E	2120	2122	6.0	0.54
 structure	MHC_I_ALPHA	6iwh	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*02	275	P	2121	-	6.06	None
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	86	Q	1001	87	8.26	0.53
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	87	S	1002	88	9.62	0.61
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	88	E	1003	89	10.09	0.8
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	89	A	1004	90	13.24	0.94
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	90	G	1005	1001	13.47	0.69
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	91	S	1006	1002	13.6	0.93
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	92	H	1007	1003	13.79	0.49
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	93	T	1008	1004	13.48	0.24
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	94	L	1009	1005	13.54	0.16
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	95	Q	1010	1006	13.88	0.12
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	96	S	1011	1007	13.87	0.22
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	97	M	1012	1008	13.02	0.23
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	98	Y	1013	1009	13.65	0.42
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	99	G	1014	1010	13.46	0.33
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	100	C	1015	1011	13.17	0.11
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	101	Y	1016	1012	10.89	0.44
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	102	L	1018	1013	4.96	0.76
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	103	G	1019	1014	4.88	2.08
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	104	P	1020	1015	8.46	2.6
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	105	D	1021	1016	12.91	2.58
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	106	G	1022	1017	13.76	1.5
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	107	L	1023	1018	14.49	1.91
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	108	L	1024	1019	14.01	0.84
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	109	L	1025	1020	17.18	0.51
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	110	H	1026	1021	17.23	0.43
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	111	G	1027	1022	17.19	0.36
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	112	Y	1028	1023	17.1	0.41
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	113	R	1029	1024	16.82	0.53
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	114	Q	1030	1025	11.68	0.42
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	115	D	1031	1026	8.26	0.33
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	116	A	1032	1027	4.3	0.26
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	117	Y	1033	1028	5.93	0.19
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	118	D	1034	1029	12.61	0.27
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	119	G	1035	1030	13.87	0.27
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	120	A	1036	1031	15.56	0.41
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	121	D	1037	1032	13.55	0.46
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	122	Y	1038	1033	16.18	0.13
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	123	I	1039	1034	14.79	0.14
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	124	A	1042	1035	9.91	0.32
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	125	L	1043	1036	7.5	0.3
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	126	N	1044	1037	6.0	0.54
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	127	E	1045	1038	9.33	0.31
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	128	D	1046	1039	11.21	0.4
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	129	L	1047	1042	14.05	0.29
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	130	R	1048	1043	16.59	0.38
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	131	S	1049	1044	15.47	0.63
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	132	W	1050	1045	13.12	0.38
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	133	T	1051	1046	11.97	0.31
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	134	A	1052	1047	5.09	0.1
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	135	A	1053	1048	7.67	0.21
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	136	D	1054	1049	9.06	0.32
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	137	M	1055	1050	8.7	0.61
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	138	A	1056	1051	8.57	0.62
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	139	A	1057	1052	8.73	0.35
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	140	Q	1058	1053	8.48	0.22
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	141	I	1059	1054	8.59	0.21
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	142	T	1060	1055	8.58	0.24
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	143	K	1061	1056	8.58	0.14
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	144	R	1061A	1057	8.54	0.19
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	145	K	1061B	1058	0.37	0.39
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	146	W	1062	1059	5.9	0.39
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	147	E	1063	1060	6.59	0.21
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	148	A	1064	1061	9.66	0.2
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	149	A	1065	1061A	8.72	0.55
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	150	D	1066	1062	7.17	0.77
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	151	E	1067	1063	6.25	0.58
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	152	A	1068	1064	5.92	0.57
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	153	E	1069	1065	6.13	0.5
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	154	R	1070	1066	6.44	0.5
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	155	R	1071	1067	5.92	0.51
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	156	R	1072	1068	5.77	0.26
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	157	S	1072A	1069	5.74	0.13
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	158	Y	1073	1070	5.15	0.18
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	159	L	1074	1071	4.93	0.23
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	160	Q	1075	1072	6.03	0.52
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	161	G	1076	1072A	5.91	0.56
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	162	L	1077	1073	5.83	0.4
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	163	C	1078	1074	6.06	0.11
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	164	V	1079	1075	6.02	0.25
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	165	E	1080	1076	6.19	0.32
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	166	S	1081	1077	6.09	0.38
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	167	L	1082	1078	6.03	0.09
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	168	R	1083	1079	6.33	0.28
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	169	R	1084	1080	6.05	0.21
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	170	Y	1085	1081	5.89	0.04
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	171	L	1086	1082	5.43	0.15
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	172	E	1087	1083	8.11	0.66
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	173	M	1088	1084	8.95	0.68
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	174	G	1089	1085	5.45	0.34
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	175	K	1090	1086	5.28	0.31
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	176	D	1091	1087	6.24	0.34
-structure	MHC_I_ALPHA	6kwk	A	Chain ID	Sus scrofa MH1*0401	177	T	1092	1088	7.41	1.22
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	86	Q	1001	87	8.26	0.53
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	87	S	1002	88	9.62	0.61
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	88	E	1003	89	10.09	0.8
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	89	A	1004	90	13.24	0.94
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	90	G	1005	1001	13.47	0.69
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	91	S	1006	1002	13.6	0.93
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	92	H	1007	1003	13.79	0.49
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	93	T	1008	1004	13.48	0.24
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	94	L	1009	1005	13.54	0.16
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	95	Q	1010	1006	13.88	0.12
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	96	S	1011	1007	13.87	0.22
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	97	M	1012	1008	13.02	0.23
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	98	Y	1013	1009	13.65	0.42
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	99	G	1014	1010	13.46	0.33
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	100	C	1015	1011	13.17	0.11
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	101	Y	1016	1012	10.89	0.44
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	102	L	1018	1013	4.96	0.76
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	103	G	1019	1014	4.88	2.08
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	104	P	1020	1015	8.46	2.6
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	105	D	1021	1016	12.91	2.58
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	106	G	1022	1017	13.76	1.5
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	107	L	1023	1018	14.49	1.91
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	108	L	1024	1019	14.01	0.84
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	109	L	1025	1020	17.18	0.51
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	110	H	1026	1021	17.23	0.43
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	111	G	1027	1022	17.19	0.36
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	112	Y	1028	1023	17.1	0.41
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	113	R	1029	1024	16.82	0.53
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	114	Q	1030	1025	11.68	0.42
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	115	D	1031	1026	8.26	0.33
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	116	A	1032	1027	4.3	0.26
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	117	Y	1033	1028	5.93	0.19
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	118	D	1034	1029	12.61	0.27
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	119	G	1035	1030	13.87	0.27
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	120	A	1036	1031	15.56	0.41
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	121	D	1037	1032	13.55	0.46
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	122	Y	1038	1033	16.18	0.13
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	123	I	1039	1034	14.79	0.14
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	124	A	1042	1035	9.91	0.32
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	125	L	1043	1036	7.5	0.3
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	126	N	1044	1037	6.0	0.54
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	127	E	1045	1038	9.33	0.31
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	128	D	1046	1039	11.21	0.4
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	129	L	1047	1042	14.05	0.29
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	130	R	1048	1043	16.59	0.38
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	131	S	1049	1044	15.47	0.63
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	132	W	1050	1045	13.12	0.38
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	133	T	1051	1046	11.97	0.31
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	134	A	1052	1047	5.09	0.1
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	135	A	1053	1048	7.67	0.21
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	136	D	1054	1049	9.06	0.32
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	137	M	1055	1050	8.7	0.61
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	138	A	1056	1051	8.57	0.62
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	139	A	1057	1052	8.73	0.35
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	140	Q	1058	1053	8.48	0.22
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	141	I	1059	1054	8.59	0.21
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	142	T	1060	1055	8.58	0.24
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	143	K	1061	1056	8.58	0.14
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	144	R	1061A	1057	8.54	0.19
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	145	K	1061B	1058	0.37	0.39
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	146	W	1062	1059	5.9	0.39
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	147	E	1063	1060	6.59	0.21
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	148	A	1064	1061	9.66	0.2
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	149	A	1065	1061A	8.72	0.55
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	150	D	1066	1062	7.17	0.77
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	151	E	1067	1063	6.25	0.58
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	152	A	1068	1064	5.92	0.57
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	153	E	1069	1065	6.13	0.5
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	154	R	1070	1066	6.44	0.5
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	155	R	1071	1067	5.92	0.51
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	156	R	1072	1068	5.77	0.26
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	157	S	1072A	1069	5.74	0.13
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	158	Y	1073	1070	5.15	0.18
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	159	L	1074	1071	4.93	0.23
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	160	Q	1075	1072	6.03	0.52
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	161	G	1076	1072A	5.91	0.56
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	162	L	1077	1073	5.83	0.4
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	163	C	1078	1074	6.06	0.11
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	164	V	1079	1075	6.02	0.25
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	165	E	1080	1076	6.19	0.32
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	166	S	1081	1077	6.09	0.38
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	167	L	1082	1078	6.03	0.09
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	168	R	1083	1079	6.33	0.28
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	169	R	1084	1080	6.05	0.21
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	170	Y	1085	1081	5.89	0.04
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	171	L	1086	1082	5.43	0.15
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	172	E	1087	1083	8.11	0.66
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	173	M	1088	1084	8.95	0.68
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	174	G	1089	1085	5.45	0.34
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	175	K	1090	1086	5.28	0.31
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	176	D	1091	1087	6.24	0.34
+structure	MHC_I_ALPHA	6kwk	A	Sus scrofa (Pig)	Sus scrofa MH1*0401	177	T	1092	1088	7.41	1.22
 structure	MHC_I_ALPHA	6kwl	A	Sus scrofa (pig)	Sus scrofa MH1*0401	86	Q	1001	87	8.06	0.29
 structure	MHC_I_ALPHA	6kwl	A	Sus scrofa (pig)	Sus scrofa MH1*0401	87	S	1002	88	9.5	0.35
 structure	MHC_I_ALPHA	6kwl	A	Sus scrofa (pig)	Sus scrofa MH1*0401	88	E	1003	89	9.77	0.41
@@ -2359,10 +2359,10 @@ structure	MHC_I_ALPHA	6lbe	A	Ctenopharyngodon idella (grass carp)	Ctenopharyngod
 structure	MHC_I_ALPHA	6lbe	A	Ctenopharyngodon idella (grass carp)	Ctenopharyngodon idella	272	N	2123	-	None	None
 structure	MHC_I_ALPHA	6lbe	A	Ctenopharyngodon idella (grass carp)	Ctenopharyngodon idella	273	F	2124	-	None	None
 structure	B2M	2x89	G	Homo sapiens (human)	Homo sapiens B2M*01	48	W	85D	84C	4.3	1.17
-structure	B2M	5nq1	E	Sus scrofa (pig)	Sus scrofa B2M	47	E	45G	45D	None	0.62
-structure	B2M	5nq1	B	Sus scrofa (pig)	Sus scrofa B2M	47	E	45G	45D	None	0.63
-structure	B2M	5nq3	E	Sus scrofa (pig)	Sus scrofa B2M	47	E	45G	45D	None	0.43
-structure	B2M	5nq3	B	Sus scrofa (pig)	Sus scrofa B2M	47	E	45G	45D	None	0.46
+structure	B2M	5nq1	E	Homo sapiens (Human)	Sus scrofa B2M	47	E	45G	45D	None	0.62
+structure	B2M	5nq1	B	Homo sapiens (Human)	Sus scrofa B2M	47	E	45G	45D	None	0.63
+structure	B2M	5nq3	E	Homo sapiens (Human)	Sus scrofa B2M	47	E	45G	45D	None	0.43
+structure	B2M	5nq3	B	Homo sapiens (Human)	Sus scrofa B2M	47	E	45G	45D	None	0.46
 structure	MHC_II_ALPHA	1fne	C	Mus musculus (house mouse)	Mus musculus MH2-AAe	2	E	2	-	4.99	None
 structure	MHC_II_ALPHA	1fne	C	Mus musculus (house mouse)	Mus musculus MH2-AAe	3	E	3	2	3.78	1.26
 structure	MHC_II_ALPHA	1fne	C	Mus musculus (house mouse)	Mus musculus MH2-AAe	4	H	4	3	4.14	0.66
@@ -2498,8 +2498,8 @@ structure	MHC_II_ALPHA	2bc4	C	Homo sapiens (human)	Homo sapiens HLA-DMA*0101	69	
 structure	MHC_II_ALPHA	4ozg	A	Homo sapiens (human)	Homo sapiens HLA-DQA1*0501	51	F	59	60	4.51	1.81
 structure	MHC_II_ALPHA	4ozg	C	Homo sapiens (human)	Homo sapiens HLA-DQA1*0501	51	F	59	60	4.14	1.68
 structure	MHC_II_ALPHA	5ksa	A	Homo sapiens (human)	Homo sapiens HLA-DQA1*0501	52	F	59	60	4.36	1.7
-structure	MHC_II_ALPHA	5ksu	D	Chain ID	Homo sapiens HLA-DQA1*0501	52	F	59	60	4.12	1.25
-structure	MHC_II_ALPHA	5ksu	A	Chain ID	Homo sapiens HLA-DQA1*0501	52	F	59	60	3.94	1.26
+structure	MHC_II_ALPHA	5ksu	D	Homo sapiens (Human)	Homo sapiens HLA-DQA1*0501	52	F	59	60	4.12	1.25
+structure	MHC_II_ALPHA	5ksu	A	Homo sapiens (Human)	Homo sapiens HLA-DQA1*0501	52	F	59	60	3.94	1.26
 structure	MHC_II_ALPHA	6mfg	C	Homo sapiens (human)	Homo sapiens HLA-DQA1*0501	51	F	59	60	4.27	1.57
 structure	MHC_II_ALPHA	6mfg	A	Homo sapiens (human)	Homo sapiens HLA-DQA1*0501	51	F	59	60	4.27	1.66
 structure	MHC_II_BETA	1d9k	H	Mus musculus (house mouse)	Mus musculus H2-ABk	62	Q	62	61A	4.46	1.63
@@ -2604,9 +2604,9 @@ structure	MHC_II_BETA	2z31	D	Mus musculus (house mouse)	Mus musculus H2-ABu	89	R
 structure	MHC_II_BETA	2z31	D	Mus musculus (house mouse)	Mus musculus H2-ABu	90	R	89	88	3.8	1.27
 structure	MHC_II_BETA	2z31	D	Mus musculus (house mouse)	Mus musculus H2-ABu	91	L	90	89	None	0.81
 structure	MHC_II_BETA	3s4s	B	Homo sapiens (human)	Homo sapiens HLA-DRB1*0101	105	Q	1016	1012	7.38	2.89
-loop_convention	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	252	E	2095	2098		
-loop_convention	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	265	L	2111	2113		
-loop_convention	MHC_I_ALPHA	1zvs	A	Homo sapiens (human)	Macaca mulatta MH1-A*01	266	P	2112	2114		
+loop_convention	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	252	E	2095	2098		
+loop_convention	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	265	L	2111	2113		
+loop_convention	MHC_I_ALPHA	1zvs	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	266	P	2112	2114		
 loop_convention	MHC_I_ALPHA	1zvs	D	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	252	E	2095	2098		
 loop_convention	MHC_I_ALPHA	1zvs	D	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	265	L	2111	2113		
 loop_convention	MHC_I_ALPHA	1zvs	D	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*01	266	P	2112	2114		
@@ -2615,9 +2615,9 @@ loop_convention	MHC_I_ALPHA	2yf6	A	Gallus gallus (chicken)	Gallus gallus MH1-B*2
 loop_convention	MHC_I_ALPHA	3bev	A	Gallus gallus (chicken)	Gallus gallus MH1-B*2101	248	D	2095	2098		
 loop_convention	MHC_I_ALPHA	3bew	D	Gallus gallus (chicken)	Gallus gallus MH1-B*2101	248	D	2095	2098		
 loop_convention	MHC_I_ALPHA	3bew	A	Gallus gallus (chicken)	Gallus gallus MH1-B*2101	248	D	2095	2098		
-loop_convention	MHC_I_ALPHA	3jts	D	Homo sapiens (human)	Macaca mulatta MH1-A*02	252	K	2095	2098		
+loop_convention	MHC_I_ALPHA	3jts	D	Macaca mulatta (Rhesus macaque)	Macaca mulatta MH1-A*02	252	K	2095	2098		
 loop_convention	MHC_I_ALPHA	3jts	G	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*02	252	K	2095	2098		
-loop_convention	MHC_I_ALPHA	3jts	A	Homo sapiens (human)	Macaca mulatta MH1-A*02	252	K	2095	2098		
+loop_convention	MHC_I_ALPHA	3jts	A	Macaca mulatta (Rhesus macaque)	Macaca mulatta MH1-A*02	252	K	2095	2098		
 loop_convention	MHC_I_ALPHA	3p73	A	Gallus gallus (chicken)	Gallus gallus MH1-Y*7100	250	D	2095	2098		
 loop_convention	MHC_I_ALPHA	3p77	A	Gallus gallus (chicken)	Gallus gallus MH1-Y*7100	247	D	2095	2098		
 loop_convention	MHC_I_ALPHA	3rwc	D	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*02	252	E	2095	2098		
@@ -2628,7 +2628,7 @@ loop_convention	MHC_I_ALPHA	3rwe	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta
 loop_convention	MHC_I_ALPHA	3rwf	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*02	252	E	2095	2098		
 loop_convention	MHC_I_ALPHA	3rwg	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*02	252	E	2095	2098		
 loop_convention	MHC_I_ALPHA	3rwi	A	Macaca mulatta (Rhesus monkey)	Macaca mulatta MH1-A*02	252	E	2095	2098		
-loop_convention	MHC_I_ALPHA	3rwj	A	Homo sapiens (human)	Macaca mulatta MH1-A*02	252	E	2095	2098		
+loop_convention	MHC_I_ALPHA	3rwj	A	Macaca mulatta (Rhesus macaque)	Macaca mulatta MH1-A*02	252	E	2095	2098		
 loop_convention	MHC_I_ALPHA	4cvx	A	Gallus gallus (chicken)	Gallus gallus MH1-B*2401	248	D	2095	2098		
 loop_convention	MHC_I_ALPHA	4cvx	D	Gallus gallus (chicken)	Gallus gallus MH1-B*2401	248	D	2095	2098		
 loop_convention	MHC_I_ALPHA	4cvz	A	Gallus gallus (chicken)	Gallus gallus MH1-B*2101	247	D	2095	2098		

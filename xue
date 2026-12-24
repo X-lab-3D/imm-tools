@@ -1,0 +1,593 @@
+.FFFFFFFF..F.F.FFF.FFFF..............s.........FFF..F.                   [100%]
+=================================== FAILURES ===================================
+_______________________________ test_number_tcr ________________________________
+
+    def test_number_tcr():
+>       n = immtools.number_tcr(TRB, constant=True)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_api.py:27: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+immtools/api.py:80: in number_tcr
+    _require_anarci()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _require_anarci():
+        if not _tcr.available():
+>           raise RuntimeError("ANARCI is not installed: pip install anarci-pyhmmer")
+E           RuntimeError: ANARCI is not installed: pip install anarci-pyhmmer
+
+immtools/api.py:235: RuntimeError
+___________________________ test_structure_functions ___________________________
+
+tmp_path = PosixPath('/private/var/folders/8n/57q8ltd92hv97b6w6m3slk4r0000gp/T/pytest-of-lixue/pytest-3/test_structure_functions0')
+
+    def test_structure_functions(tmp_path):
+        pdb = DATA / "3qdg_rcsb.pdb"
+        rows = immtools.annotate(pdb)
+>       assert [r["type"] for r in rows] == ["MHC_I", "B2M", "peptide", "TCR_alpha", "TCR_beta"]
+E       AssertionError: assert ['MHC_I', 'B2...her', 'other'] == ['MHC_I', 'B2...', 'TCR_beta']
+E         
+E         At index 3 diff: 'other' != 'TCR_alpha'
+E         Use -v to get more diff
+
+tests/test_api.py:38: AssertionError
+________________________________ test_examples _________________________________
+
+tmp_path = PosixPath('/private/var/folders/8n/57q8ltd92hv97b6w6m3slk4r0000gp/T/pytest-of-lixue/pytest-3/test_examples0')
+
+    def test_examples(tmp_path):
+        """The example scripts run on the test structures."""
+        import subprocess
+        import sys
+        ex = Path(__file__).parents[1] / "examples"
+>       r = subprocess.run([sys.executable, ex / "cdr3_table.py", DATA / "1mi5_tcr_pmhc.pdb"],
+                           capture_output=True, text=True, check=True)
+
+tests/test_api.py:64: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = True, timeout = None, check = True
+popenargs = (['/Users/lixue/tools/miniconda3/bin/python', PosixPath('/Users/lixue/Downloads/imm-tools/examples/cdr3_table.py'), PosixPath('/Users/lixue/Downloads/imm-tools/tests/data/1mi5_tcr_pmhc.pdb')],)
+kwargs = {'text': True, 'stdout': -1, 'stderr': -1}
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout is given, and the process takes too long, a TimeoutExpired
+        exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/Users/lixue/tools/miniconda3/bin/python', PosixPath('/Users/lixue/Downloads/imm-tools/examples/cdr3_table.py'), PosixPath('/Users/lixue/Downloads/imm-tools/tests/data/1mi5_tcr_pmhc.pdb')]' returned non-zero exit status 1.
+
+../../tools/miniconda3/lib/python3.12/subprocess.py:571: CalledProcessError
+______________________________ test_docking_rmsd _______________________________
+
+tmp_path = PosixPath('/private/var/folders/8n/57q8ltd92hv97b6w6m3slk4r0000gp/T/pytest-of-lixue/pytest-3/test_docking_rmsd0')
+
+    def test_docking_rmsd(tmp_path):
+        """A model with other chain IDs and numbering scores perfectly against its reference."""
+        import subprocess
+        import sys
+        model = []
+        rename = {"A": "Q", "B": "R", "C": "S", "D": "T", "E": "U"}
+        for line in (DATA / "3qdg_rcsb.pdb").read_text().splitlines():
+            if line.startswith(("ATOM", "HETATM")) and line[21] in rename:
+                line = f"{line[:21]}{rename[line[21]]}{int(line[22:26]) + 300:4d}{line[26:]}"
+            if line.startswith(("ATOM", "HETATM", "TER", "END")):
+                model.append(line)
+        m = tmp_path / "model.pdb"
+        m.write_text("\n".join(model) + "\n")
+        ex = Path(__file__).parents[1] / "examples" / "docking_rmsd.py"
+>       r = subprocess.run([sys.executable, ex, DATA / "3qdg_rcsb.pdb", m],
+                           capture_output=True, text=True, check=True)
+
+tests/test_api.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = True, timeout = None, check = True
+popenargs = (['/Users/lixue/tools/miniconda3/bin/python', PosixPath('/Users/lixue/Downloads/imm-tools/examples/docking_rmsd.py'), ...th('/private/var/folders/8n/57q8ltd92hv97b6w6m3slk4r0000gp/T/pytest-of-lixue/pytest-3/test_docking_rmsd0/model.pdb')],)
+kwargs = {'text': True, 'stdout': -1, 'stderr': -1}
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout is given, and the process takes too long, a TimeoutExpired
+        exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/Users/lixue/tools/miniconda3/bin/python', PosixPath('/Users/lixue/Downloads/imm-tools/examples/docking_rmsd.py'), PosixPath('/Users/lixue/Downloads/imm-tools/tests/data/3qdg_rcsb.pdb'), PosixPath('/private/var/folders/8n/57q8ltd92hv97b6w6m3slk4r0000gp/T/pytest-of-lixue/pytest-3/test_docking_rmsd0/model.pdb')]' returned non-zero exit status 1.
+
+../../tools/miniconda3/lib/python3.12/subprocess.py:571: CalledProcessError
+_________________________ test_annotate_allele_sources _________________________
+
+    def test_annotate_allele_sources():
+        srcs = immtools.allele_sources()
+        assert srcs["vdjonline"]["species"] == "human" and "Mikelov" in srcs["vdjonline"]["citation"]
+        pdb = DATA / "1mi5_tcr_pmhc.pdb"
+        default = immtools.annotate(pdb, chains="D")
+        assert default == immtools.annotate(pdb, chains="D", freq="vdjonline")
+>       assert default[0]["closest_common_allele"].startswith("TRAV26-2")
+E       AssertionError: assert False
+E        +  where False = <built-in method startswith of str object at 0x104e535b0>('TRAV26-2')
+E        +    where <built-in method startswith of str object at 0x104e535b0> = ''.startswith
+
+tests/test_api.py:102: AssertionError
+________________________________ test_seq_types ________________________________
+
+    def test_seq_types():
+        out, _ = run("imm_seq", PDB1)
+>       assert [h.split("|")[1] for h in out.splitlines() if h.startswith(">")] == \
+            ["MHC_I", "B2M", "peptide", "TCR_alpha", "TCR_beta"]
+E       AssertionError: assert ['MHC_I', 'B2...her', 'other'] == ['MHC_I', 'B2...', 'TCR_beta']
+E         
+E         At index 3 diff: 'other' != 'TCR_alpha'
+E         Use -v to get more diff
+
+tests/test_tools.py:30: AssertionError
+________________________________ test_annotate _________________________________
+
+    def test_annotate():
+        out, _ = run("imm_annotate", PDB1)
+        rows = {r["chain"]: r for r in tsv(out)}
+        assert rows["A"]["gene_allele"].startswith("HLA-B*08:01") and rows["A"]["identity"] == "100.0"
+>       assert rows["D"]["gene_allele"].startswith("TRAV26-2") and rows["E"]["gene_allele"].startswith("TRBV7-8")
+E       AssertionError: assert (False)
+E        +  where False = <built-in method startswith of str object at 0x104e535b0>('TRAV26-2')
+E        +    where <built-in method startswith of str object at 0x104e535b0> = ''.startswith
+
+tests/test_tools.py:41: AssertionError
+___________________________ test_annotate_mouse_tcr ____________________________
+
+    def test_annotate_mouse_tcr():
+        """Species comes from the closest germline: 2PXY chain E is a mouse TCR beta although
+        ANARCI's best HMM is human; mouse TCRs get no (human) common allele."""
+        rows = {r["chain"]: r for r in tsv(run("imm_annotate", PDB2)[0])}
+>       assert rows["E"]["species"] == "Mus musculus" and rows["E"]["closest_common_allele"] == ""
+               ^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'species'
+
+tests/test_tools.py:60: KeyError
+_______________________ test_only_number_columns_change ________________________
+
+    def test_only_number_columns_change():
+        src = PDB1.read_text()
+        out, _ = run("imm_mhcnum", PDB1)
+>       out, _ = run("imm_tcrnum", "-const", inp=out)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_tools.py:82: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+inp = 'REMARK 999 imm-tools 0.5.0 imm_mhcnum: IMGT numbering, MHC model set 2026.11\nATOM      1  N   GLY A   1      64.796 ...                                  \nEND                                                                             \n'
+cwd = None, args = ('imm_tcrnum', '-const')
+
+    def run(*args, inp=None, cwd=None):
+        p = subprocess.run([str(a) for a in args], input=inp, capture_output=True, text=True, cwd=cwd)
+>       assert p.returncode == 0, p.stderr
+E       AssertionError: ERROR!! TCR numbering needs ANARCI:  pip install anarci-pyhmmer
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['imm_tcrnum', '-const'], returncode=1, stdout='', stderr='ERROR!! TCR numbering needs ANARCI:  pip install anarci-pyhmmer\n').returncode
+
+tests/test_tools.py:14: AssertionError
+__________________________ test_tcrnum_v_and_constant __________________________
+
+    def test_tcrnum_v_and_constant():
+>       out, _ = run("imm_tcrnum", PDB1)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_tools.py:101: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+inp = None, cwd = None
+args = ('imm_tcrnum', PosixPath('/Users/lixue/Downloads/imm-tools/tests/data/1mi5_tcr_pmhc.pdb'))
+
+    def run(*args, inp=None, cwd=None):
+        p = subprocess.run([str(a) for a in args], input=inp, capture_output=True, text=True, cwd=cwd)
+>       assert p.returncode == 0, p.stderr
+E       AssertionError: ERROR!! TCR numbering needs ANARCI:  pip install anarci-pyhmmer
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['imm_tcrnum', '/Users/lixue/Downloads/imm-tools/tests/data/1mi5_tcr_pmhc.pdb'], returncode=1, stdout='', stderr='ERROR!! TCR numbering needs ANARCI:  pip install anarci-pyhmmer\n').returncode
+
+tests/test_tools.py:14: AssertionError
+_____________________________ test_check_pipeline ______________________________
+
+    def test_check_pipeline():
+        out, _ = run("imm_mhcnum", PDB1)
+>       out, _ = run("imm_tcrnum", inp=out)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_tools.py:119: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+inp = 'REMARK 999 imm-tools 0.5.0 imm_mhcnum: IMGT numbering, MHC model set 2026.11\nATOM      1  N   GLY A   1      64.796 ...                                  \nEND                                                                             \n'
+cwd = None, args = ('imm_tcrnum',)
+
+    def run(*args, inp=None, cwd=None):
+        p = subprocess.run([str(a) for a in args], input=inp, capture_output=True, text=True, cwd=cwd)
+>       assert p.returncode == 0, p.stderr
+E       AssertionError: ERROR!! TCR numbering needs ANARCI:  pip install anarci-pyhmmer
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['imm_tcrnum'], returncode=1, stdout='', stderr='ERROR!! TCR numbering needs ANARCI:  pip install anarci-pyhmmer\n').returncode
+
+tests/test_tools.py:14: AssertionError
+___________________________________ test_cdr ___________________________________
+
+    def test_cdr():
+>       out, _ = run("imm_cdr", PDB1)
+                 ^^^^^^^^^^^^^^^^^^^^
+
+tests/test_tools.py:130: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+inp = None, cwd = None
+args = ('imm_cdr', PosixPath('/Users/lixue/Downloads/imm-tools/tests/data/1mi5_tcr_pmhc.pdb'))
+
+    def run(*args, inp=None, cwd=None):
+        p = subprocess.run([str(a) for a in args], input=inp, capture_output=True, text=True, cwd=cwd)
+>       assert p.returncode == 0, p.stderr
+E       AssertionError: ERROR!! TCR numbering needs ANARCI:  pip install anarci-pyhmmer
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['imm_cdr', '/Users/lixue/Downloads/imm-tools/tests/data/1mi5_tcr_pmhc.pdb'], returncode=1, stdout='', stderr='ERROR!! TCR numbering needs ANARCI:  pip install anarci-pyhmmer\n').returncode
+
+tests/test_tools.py:14: AssertionError
+__________________________ test_complex_rechain_split __________________________
+
+tmp_path = PosixPath('/private/var/folders/8n/57q8ltd92hv97b6w6m3slk4r0000gp/T/pytest-of-lixue/pytest-3/test_complex_rechain_split0')
+
+    def test_complex_rechain_split(tmp_path):
+        out, err = run("imm_complex", "-2", TWO)
+>       assert "complex 2: tcra=E tcrb=F mhc=G mhcb=H pep=Q" in err
+E       AssertionError: assert 'complex 2: tcra=E tcrb=F mhc=G mhcb=H pep=Q' in 'complex 1: mhc=C mhcb=D pep=P\ncomplex 2: mhc=G mhcb=H pep=Q\n'
+
+tests/test_tools.py:139: AssertionError
+_____________________ test_header_records_follow_numbering _____________________
+
+    def test_header_records_follow_numbering():
+        """HELIX / SHEET / SSBOND point at residues that exist after renumbering (PyMOL reads them)."""
+        import sys
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        from immtools import _io
+>       out, _ = run("imm_tcrnum", "-const", DATA / "3qdg_rcsb.pdb")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_tools.py:169: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+inp = None, cwd = None
+args = ('imm_tcrnum', '-const', PosixPath('/Users/lixue/Downloads/imm-tools/tests/data/3qdg_rcsb.pdb'))
+
+    def run(*args, inp=None, cwd=None):
+        p = subprocess.run([str(a) for a in args], input=inp, capture_output=True, text=True, cwd=cwd)
+>       assert p.returncode == 0, p.stderr
+E       AssertionError: ERROR!! TCR numbering needs ANARCI:  pip install anarci-pyhmmer
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['imm_tcrnum', '-const', '/Users/lixue/Downloads/imm-tools/tests/data/3qdg_rcsb.pdb'], returncode=1, stdout='', stderr='ERROR!! TCR numbering needs ANARCI:  pip install anarci-pyhmmer\n').returncode
+
+tests/test_tools.py:14: AssertionError
+______________________ test_secondary_structure_unchanged ______________________
+
+    def test_secondary_structure_unchanged():
+        """After renumbering (descending IMGT insertion codes!) viewers see the same SS."""
+        src = (DATA / "3qdg_rcsb.pdb").read_text()
+>       out, _ = run("imm_tcrnum", "-const", DATA / "3qdg_rcsb.pdb")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_tools.py:202: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+inp = None, cwd = None
+args = ('imm_tcrnum', '-const', PosixPath('/Users/lixue/Downloads/imm-tools/tests/data/3qdg_rcsb.pdb'))
+
+    def run(*args, inp=None, cwd=None):
+        p = subprocess.run([str(a) for a in args], input=inp, capture_output=True, text=True, cwd=cwd)
+>       assert p.returncode == 0, p.stderr
+E       AssertionError: ERROR!! TCR numbering needs ANARCI:  pip install anarci-pyhmmer
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['imm_tcrnum', '-const', '/Users/lixue/Downloads/imm-tools/tests/data/3qdg_rcsb.pdb'], returncode=1, stdout='', stderr='ERROR!! TCR numbering needs ANARCI:  pip install anarci-pyhmmer\n').returncode
+
+tests/test_tools.py:14: AssertionError
+___________________________ test_mmcif_in_mmcif_out ____________________________
+
+tmp_path = PosixPath('/private/var/folders/8n/57q8ltd92hv97b6w6m3slk4r0000gp/T/pytest-of-lixue/pytest-3/test_mmcif_in_mmcif_out0')
+
+    def test_mmcif_in_mmcif_out(tmp_path):
+        """mmCIF input gives mmCIF output with the same numbering as the PDB route."""
+        import gemmi
+        cif = DATA / "3qdg_rcsb.cif"
+>       out, _ = run("imm_tcrnum", "-const", cif)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_tools.py:212: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+inp = None, cwd = None
+args = ('imm_tcrnum', '-const', PosixPath('/Users/lixue/Downloads/imm-tools/tests/data/3qdg_rcsb.cif'))
+
+    def run(*args, inp=None, cwd=None):
+        p = subprocess.run([str(a) for a in args], input=inp, capture_output=True, text=True, cwd=cwd)
+>       assert p.returncode == 0, p.stderr
+E       AssertionError: ERROR!! TCR numbering needs ANARCI:  pip install anarci-pyhmmer
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['imm_tcrnum', '-const', '/Users/lixue/Downloads/imm-tools/tests/data/3qdg_rcsb.cif'], returncode=1, stdout='', stderr='ERROR!! TCR numbering needs ANARCI:  pip install anarci-pyhmmer\n').returncode
+
+tests/test_tools.py:14: AssertionError
+__________________________ test_mmcif_long_chain_ids ___________________________
+
+tmp_path = PosixPath('/private/var/folders/8n/57q8ltd92hv97b6w6m3slk4r0000gp/T/pytest-of-lixue/pytest-3/test_mmcif_long_chain_ids0')
+
+    def test_mmcif_long_chain_ids(tmp_path):
+        """Chain IDs longer than one character (only possible in mmCIF)."""
+        import gemmi
+        doc = gemmi.cif.read(str(DATA / "3qdg_rcsb.cif"))
+        b = doc.sole_block()
+        at = b.get_mmcif_category("_atom_site.")
+        at["auth_asym_id"] = [c + "x" for c in at["auth_asym_id"]]
+        b.set_mmcif_category("_atom_site.", at)
+        f = tmp_path / "long.cif"
+        doc.write_file(str(f))
+        out, err = run("imm_rechain", f)
+>       assert "tcra: Dx -> A" in err and "mhc: Ax -> M" in err
+E       AssertionError: assert ('tcra: Dx -> A' in 'mhc: Ax -> M\nb2m: Bx -> 2\npep: Cx -> P\n')
+
+tests/test_tools.py:243: AssertionError
+______________________________ test_common_allele ______________________________
+
+    def test_common_allele():
+        """Closest common allele: germline chain -> no differences; a point mutation is listed."""
+>       row, n = _common(SEQ_TRAV12_2)
+                 ^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_units.py:282: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_units.py:276: in _common
+    n = number_tcr(seq)
+        ^^^^^^^^^^^^^^^
+immtools/api.py:80: in number_tcr
+    _require_anarci()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _require_anarci():
+        if not _tcr.available():
+>           raise RuntimeError("ANARCI is not installed: pip install anarci-pyhmmer")
+E           RuntimeError: ANARCI is not installed: pip install anarci-pyhmmer
+
+immtools/api.py:235: RuntimeError
+_______________________ test_common_allele_other_species _______________________
+
+    def test_common_allele_other_species():
+        from immtools import _alleles, number_tcr
+>       n = number_tcr(SEQ_TRAV12_2)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_units.py:293: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+immtools/api.py:80: in number_tcr
+    _require_anarci()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _require_anarci():
+        if not _tcr.available():
+>           raise RuntimeError("ANARCI is not installed: pip install anarci-pyhmmer")
+E           RuntimeError: ANARCI is not installed: pip install anarci-pyhmmer
+
+immtools/api.py:235: RuntimeError
+__________________________ test_allele_source_plugin ___________________________
+
+tmp_path = PosixPath('/private/var/folders/8n/57q8ltd92hv97b6w6m3slk4r0000gp/T/pytest-of-lixue/pytest-3/test_allele_source_plugin0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1250d6d50>
+
+    def test_allele_source_plugin(tmp_path, monkeypatch):
+        """A new source is just a table file: populations, frequencies and min_freq are honoured."""
+        from immtools import _alleles, number_tcr
+>       n = number_tcr(SEQ_TRAV12_2)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_units.py:302: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+immtools/api.py:80: in number_tcr
+    _require_anarci()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _require_anarci():
+        if not _tcr.available():
+>           raise RuntimeError("ANARCI is not installed: pip install anarci-pyhmmer")
+E           RuntimeError: ANARCI is not installed: pip install anarci-pyhmmer
+
+immtools/api.py:235: RuntimeError
+_________________________ test_allele_builder_helpers __________________________
+
+    def test_allele_builder_helpers():
+        """dev/alleles/germline.py: reading-frame repair and IMGT numbering by alignment."""
+        import sys
+        from pathlib import Path
+        sys.path.insert(0, str(Path(__file__).parents[1] / "dev" / "alleles"))
+        import germline
+        from immtools import _alleles
+        assert germline.translations("QVQL") == ["QVQL"]
+        assert germline.translations("*QVQL") == ["QVQL"]           # partial first codon
+        # protein with a stop: the reading frames of the nucleotides without one are candidates
+        # (number() then keeps the one that aligns to the germline)
+        assert "QVQL" in germline.translations("Q*", "ACAGGTGCAGCTG")
+        assert germline.translations("Q*", "AAAGTAATTAGGTAG") == []    # stop in every frame
+        # numbering reproduces the shipped table
+        a = _alleles.load("vdjonline").alleles[("all", "TRBV7-8")][0]
+        protein = a.imgt.replace("-", "")
+>       assert germline.number(protein, "TRBV7-8", "V") == a.imgt
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_units.py:365: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+dev/alleles/germline.py:44: in number
+    g = templates(species)[segment].get(gene_key(gene))
+        ^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+species = 'human'
+
+    def templates(species="human"):
+        """segment -> gene -> ANARCI's IMGT-gapped germline (first allele of the gene)."""
+        if species not in _TEMPLATES:
+>           from anarci_pyhmmer.germlines import all_germlines
+E           ModuleNotFoundError: No module named 'anarci_pyhmmer'
+
+dev/alleles/germline.py:23: ModuleNotFoundError
+=============================== warnings summary ===============================
+../../tools/miniconda3/lib/python3.12/site-packages/anyio/pytest_plugin.py:14
+  /Users/lixue/tools/miniconda3/lib/python3.12/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_api.py::test_number_tcr - RuntimeError: ANARCI is not insta...
+FAILED tests/test_api.py::test_structure_functions - AssertionError: assert [...
+FAILED tests/test_api.py::test_examples - subprocess.CalledProcessError: Comm...
+FAILED tests/test_api.py::test_docking_rmsd - subprocess.CalledProcessError: ...
+FAILED tests/test_api.py::test_annotate_allele_sources - AssertionError: asse...
+FAILED tests/test_tools.py::test_seq_types - AssertionError: assert ['MHC_I',...
+FAILED tests/test_tools.py::test_annotate - AssertionError: assert (False)
+FAILED tests/test_tools.py::test_annotate_mouse_tcr - KeyError: 'species'
+FAILED tests/test_tools.py::test_only_number_columns_change - AssertionError:...
+FAILED tests/test_tools.py::test_tcrnum_v_and_constant - AssertionError: ERRO...
+FAILED tests/test_tools.py::test_check_pipeline - AssertionError: ERROR!! TCR...
+FAILED tests/test_tools.py::test_cdr - AssertionError: ERROR!! TCR numbering ...
+FAILED tests/test_tools.py::test_complex_rechain_split - AssertionError: asse...
+FAILED tests/test_tools.py::test_header_records_follow_numbering - AssertionE...
+FAILED tests/test_tools.py::test_secondary_structure_unchanged - AssertionErr...
+FAILED tests/test_tools.py::test_mmcif_in_mmcif_out - AssertionError: ERROR!!...
+FAILED tests/test_tools.py::test_mmcif_long_chain_ids - AssertionError: asser...
+FAILED tests/test_units.py::test_common_allele - RuntimeError: ANARCI is not ...
+FAILED tests/test_units.py::test_common_allele_other_species - RuntimeError: ...
+FAILED tests/test_units.py::test_allele_source_plugin - RuntimeError: ANARCI ...
+FAILED tests/test_units.py::test_allele_builder_helpers - ModuleNotFoundError...
+21 failed, 32 passed, 1 skipped, 1 warning in 12.10s
