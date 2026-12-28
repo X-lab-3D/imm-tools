@@ -71,7 +71,14 @@ class Context:
 
 def tcr_pmhc(ctx):
     """MHC heavy chain (or class II alpha) + beta2m (or class II beta) + peptide in the
-    groove + the TCR pair touching them."""
+    groove + the TCR pair docked on them.
+
+    All pMHCs are built first; TCRs are then docked over all of them at once, by contacts
+    with the peptide first and with the whole face (MHC + peptide) second. A docked TCR
+    sits on the peptide, while in crystals with several copies a TCR can touch a
+    neighbouring copy's MHC more than its own (2AK4: TCR I/J packs against MHC A but
+    sits on peptide H of MHC F). Ranking by face contacts alone, MHC by MHC in file order,
+    gave such a neighbour to the first MHC."""
     out = []
     for m in ctx.chains("mhc"):
         cx = {"mhc": m}
@@ -79,16 +86,29 @@ def tcr_pmhc(ctx):
         ctx.take("b2m" if ctx.ident[m]["kind"] == "MHC_I" else "mhcb", [m], cx)
         groove = [cx[r] for r in ("mhc", "mhcb") if r in cx]
         ctx.take("pep", groove, cx)
-        face = groove + ([cx["pep"]] if "pep" in cx else [])
-        a = ctx.take("tcra", face, cx)
-        if a:
-            ctx.take("tcrb", [a], cx)
-        else:
-            b = ctx.take("tcrb", face, cx)
-            if b:
-                ctx.take("tcra", [b], cx)
         out.append(cx)
-    return out
+
+    def face(cx):
+        return [cx[r] for r in ("mhc", "mhcb", "pep") if r in cx]
+
+    # every (TCR chain, pMHC) pair touching the face, best docked first:
+    # (peptide contacts, face contacts), then file order of chain and pMHC
+    cand = []
+    for i, cx in enumerate(out):
+        for role in ("tcra", "tcrb"):
+            for t in ctx.chains(role):
+                n_face = sum(ctx.n(t, c) for c in face(cx))
+                if n_face >= MIN_CONTACTS:
+                    n_pep = ctx.n(t, cx["pep"]) if "pep" in cx else 0
+                    cand.append((-n_pep, -n_face, ctx.ids.index(t), i, role, t))
+    for *_, i, role, t in sorted(cand):
+        cx = out[i]
+        if t not in ctx.free or "tcra" in cx or "tcrb" in cx:
+            continue
+        cx[role] = t
+        ctx.use(t)
+        ctx.take("tcrb" if role == "tcra" else "tcra", [t], cx)
+    return [{r: cx[r] for r in ROLES if r in cx} for cx in out]     # keys in role order
 
 
 def lone_b2m(ctx):

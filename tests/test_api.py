@@ -32,6 +32,15 @@ def test_number_tcr():
         immtools.number_tcr(HLA_A2)
 
 
+def test_complexes_dock_tcr_on_its_peptide():
+    # 2AK4: TCR I/J of copy 2 packs against MHC A of copy 1 (crystal contact, more CA-CA
+    # contacts than copy 1's own TCR D/E has with A) but sits on peptide H of MHC F.
+    # Each TCR must go with the pMHC whose peptide it touches, not with the first MHC.
+    assert immtools.complexes(DATA / "2ak4_two_copies_ca.pdb") == [
+        {"mhc": "A", "b2m": "B", "pep": "C", "tcra": "D", "tcrb": "E"},
+        {"mhc": "F", "b2m": "G", "pep": "H", "tcra": "I", "tcrb": "J"}]
+
+
 def test_structure_functions(tmp_path):
     pdb = DATA / "3qdg_rcsb.pdb"
     rows = immtools.annotate(pdb)

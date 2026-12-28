@@ -282,7 +282,10 @@ with an underscore are internal.
 
 `imm_complex`, `imm_rechain`, `imm_split` and `imm_annotate` group chains into complexes by
 type and contacts (CA–CA ≤ 8 Å): MHC heavy chain (or class II α) → β2m (or class II β) → the
-peptide touching the groove → the TCR α/β pair touching the pMHC. TCRs without pMHC and lone
+peptide touching the groove → the TCR α/β pair docked on that pMHC. TCRs are
+docked after all pMHCs are built, by contacts with the **peptide** first and with
+the MHC second, so that in crystals with several copies a TCR packed against a
+neighbouring copy's MHC (2AK4) is not taken for that MHC's own TCR. TCRs without pMHC and lone
 MHC chains form complexes of their own.
 
 Standard layout (`imm_rechain`): A TCR α (or γ), B TCR β (or δ), M MHC class I heavy chain /
